@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 
-from .api import plot_scheme
+from awesomefigures.api import plot_scheme
 
 
 def pie_plot(

@@ -46,3 +46,7 @@ of the private TrendEstimation manuscript requires its source, fonts and
 frozen figure inputs, and was not attempted. The names of new renderer
 abstractions are decisions made for this candidate; they are not guarantees of
 final public API stability until author review.
+
+## Final architecture migration — phase 1
+
+Move legacy style, axes, chart schemes, named palettes, registry, vector accessibility and publication context implementations into domain packages. Existing import paths remain aliases to preserve downstream code and monkeypatch identity. Publication and raster accessibility retain their original implementation in package initializers for this phase; further splitting requires regression validation. No numerical algorithm changes intended. CI and exact TeX validation are pending.
