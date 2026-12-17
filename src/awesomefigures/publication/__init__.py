@@ -20,7 +20,7 @@ import matplotlib as mpl
 import matplotlib.pyplot as plt
 from matplotlib.text import Text
 
-from .style import save_figure, style_context
+from awesomefigures.style import save_figure, style_context
 
 TEX_PT_PER_INCH = 72.27
 _ENGINE = ("pdflatex", "xelatex", "lualatex")

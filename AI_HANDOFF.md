@@ -24,3 +24,7 @@ Validation evidence: [testing report](docs/development/testing.md).
 A usable TeX engine and a full Jupyter kernel path remain acceptance gates.
 The ordinary Python notebook code cells and strict Sphinx saved-output build
 passed locally; historical notebook files were not overwritten.
+
+## Domain migration phase 1
+
+Review the draft PR for the final architecture branch. Implementation relocation is the first phase only; run pytest, strict Sphinx and real LaTeX integration, inspect compatibility imports, then split publication and accessibility internals and remaining style responsibilities. Do not merge until validated and authorized.
